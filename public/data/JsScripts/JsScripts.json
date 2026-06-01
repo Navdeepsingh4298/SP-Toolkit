@@ -17,6 +17,12 @@
       "folder": "disableContinueBtnForXseconds",
       "metaPath": "/data/JsScripts/disableContinueBtnForXseconds/meta.json",
       "codePath": "/data/JsScripts/disableContinueBtnForXseconds/code.txt"
+    },
+    {
+      "id": "cssInGridQ",
+      "folder": "cssInGridQ",
+      "metaPath": "/data/JsScripts/cssInGridQ/meta.json",
+      "codePath": "/data/JsScripts/cssInGridQ/code.txt"
     }
   ]
 }

@@ -1,0 +1,5 @@
+{
+    "snippetName": "CSS in Grid Layout",
+    "oneLineDescription": "A CSS snippet that demonstrates how to use CSS to style a grid layout, including separating 'NA' options for better visibility, adding borders to all rows, and applying colors to alternate rows for improved readability.",
+    "description": "This CSS snippet is designed to enhance the visual presentation of a grid layout. It includes styles to separate 'NA' options, making them more distinguishable. Additionally, it adds borders to all rows for clearer separation and applies alternating colors to rows, improving readability and overall aesthetics of the grid. The snippet can be easily integrated into any grid-based layout to enhance its appearance and usability. \n - Adding css to separate 'NA' option. Just for better visibility \n - Adding border for all rows \n - Adding colors to alternate rows"
+}

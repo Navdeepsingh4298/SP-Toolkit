@@ -1,0 +1,69 @@
+<note>==========================================================
+							Start = Example 
+=================================================================
+Description:
+Adding css to separate "NA" option. Just for better visibility
+Adding border for all rows
+Adding colors to alternate rows
+=================================================================</note>
+<radio 
+  label="q3">
+  <title>Rate the Video Games</title>
+  <comment>Select one in each row</comment>
+  <row label="r1">COD</row>
+  <row label="r2">CSGO</row>
+  <row label="r3">GTA</row>
+  <row label="r4">NFS</row>
+  <row label="r5" open="1" openOptional="1" openSize="25" optional="1" randomize="0">other (please specify):</row>
+  <col label="c1" value="1">1</col>
+  <col label="c2" value="2">2</col>
+  <col label="c3" value="3">3</col>
+  <col label="c4" value="4">4</col>
+  <col label="c5" value="5">5</col>
+  <col label="c99" value="99">NA</col>
+  <style name="question.after" wrap="ready"><![CDATA[
+// Adding Separator for 'NA' option
+  
+$ ('#q3_c99').css({
+  	'border-left': '2px solid #ff0000' 
+  })
+  $ ('td[headers="q3_c99"]').css({
+  	'border-left': '2px solid #ff0000' 
+  })
+  
+  // Adding Separator between rows and options
+  
+  /* Method 1
+    $ ('td[headers="q3_c1"]').css({
+  	'border-left': '2px solid #000000' 
+  })
+  */
+  
+  // Method 2
+  $ (".row-elements").each(function(){
+  	$ ('th[scope=row]').css({
+  	'border-right': '2px solid #000000' 
+  })
+  })
+  
+  
+  // Adding box for rows
+$ ("tbody:nth-child(2)").css({
+  	'border': '2px solid #000000'
+  })
+    
+    
+  // Adding colors to alternate rows
+  
+$ ('.odd').find('th').css({'background-color': "#B4E380"})
+$ ('.odd').find('td').css({'background-color': "#B4E380"})
+$ ('.even').find('th').css({'background-color': "#F6FB7A"})
+$ ('.even').find('td').css({'background-color': "#F6FB7A"})
+]]></style>
+</radio>
+
+<suspend/>
+
+<note>==========================================================
+							End = Example 
+=================================================================</note>
